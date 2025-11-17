@@ -15,5 +15,7 @@ namespace Pal_Adel_Lab2.Data
         }
 
         public DbSet<Pal_Adel_Lab2.Models.Book> Book { get; set; } = default!;
+        public DbSet<Pal_Adel_Lab2.Models.Publisher> Publisher { get; set; } = default!;
+        public DbSet<Pal_Adel_Lab2.Models.Author> Author { get; set; } = default!;
     }
 }
