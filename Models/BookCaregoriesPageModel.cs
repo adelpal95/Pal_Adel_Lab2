@@ -1,11 +1,11 @@
 ﻿using Microsoft.AspNetCore.Mvc.RazorPages;
-
+using Pal_Adel_Lab2.Data;
 namespace Pal_Adel_Lab2.Models
 {
     public class BookCaregoriesPageModel : PageModel
     {
         public List<AssignedCategoryData> AssignedCategoryDataList;
-        public void PopulateAssignedCategoryData(Pal_Adel_Lab2Context context,
+        public void PopulateAssignedCategoryData(Data.Pal_Adel_Lab2Context context,
         Book book)
         {
             var allCategories = context.Category;
@@ -22,7 +22,7 @@ namespace Pal_Adel_Lab2.Models
                 });
             }
         }
-        public void UpdateBookCategories(Pal_Adel_Lab2Context context,
+        public void UpdateBookCategories(Data.Pal_Adel_Lab2Context context,
         string[] selectedCategories, Book bookToUpdate)
         {
             if (selectedCategories == null)
@@ -60,6 +60,6 @@ namespace Pal_Adel_Lab2.Models
                 }
             }
         }
-    {
     }
-}
+ }
+
